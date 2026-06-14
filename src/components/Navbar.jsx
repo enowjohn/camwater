@@ -9,6 +9,7 @@ const LINKS = [
   { to: '/community', label: 'Community' },
   { to: '/dashboard', label: 'Dashboard' },
   { to: '/about', label: 'About' },
+  { to: '/author', label: 'Author' },
 ];
 
 export default function Navbar() {
@@ -18,7 +19,7 @@ export default function Navbar() {
     <header className="site-header">
       <div className="container site-header-inner">
         <NavLink to="/" className="site-logo" onClick={() => setOpen(false)}>
-          <span className="site-logo-mark">CA</span>
+          <span className="site-logo-mark"><img src='logo/logo.png'></img></span>
           <span className="site-logo-text">CamAqua</span>
         </NavLink>
 

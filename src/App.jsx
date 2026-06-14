@@ -8,6 +8,7 @@ import Resources from './pages/Resources';
 import Community from './pages/Community';
 import Dashboard from './pages/Dashboard';
 import About from './pages/About';
+import Author from './pages/Author';
 import NotFound from './pages/NotFound';
 
 function ScrollToTop() {
@@ -27,6 +28,7 @@ export default function App() {
           <Route path="/community" element={<Community />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/about" element={<About />} />
+          <Route path="/author" element={<Author />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
